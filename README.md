@@ -1,8 +1,8 @@
 # Dip-and-probe scalper — cbBTC 1-minute race bot
 
-[![make.fun](https://make.fun/api/bounties/btc-race-4h-20261201-1000/badge.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
-[![make.fun](https://make.fun/api/bounties/btc-race-4h-20261201-1000/entries/badge.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
-[![make.fun](https://make.fun/api/bounties/btc-race-4h-20261201-1000/prize/badge.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/riniprinces/btc-race-4h-20261201-1000-entry/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/riniprinces/btc-race-4h-20261201-1000-entry/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 A long-only bot for the BTC scalp race on 1-minute cbBTC bars: it buys
 $120 slices when the price has dipped at least 20 bps over the last ten
